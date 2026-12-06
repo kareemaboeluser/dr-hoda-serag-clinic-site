@@ -52,7 +52,7 @@ export function App() {
       <figure className="band">
         <img src={horizon} alt="سماء غروب بدرجات البرتقالي والبنفسجي فوق سطح ماء هادئ." />
         <figcaption>
-          صورة من ويكيميديا كومنز، رخصة CC0 — ليست من العيادة. الغروب اللي في الصفحة دي هو
+          صورة من ويكيميديا كومنز، رخصة <span className="lat-in">CC0</span> — ليست من العيادة. الغروب اللي في الصفحة دي هو
           «تشوفي الدنيا بالألوان».
         </figcaption>
       </figure>
@@ -107,16 +107,16 @@ export function App() {
         <article className="course">
           <p className="c-num">01</p>
           <div>
-            <h3>Back To Life</h3>
+            <h3 className="lat">Back To Life</h3>
             <p className="c-tag">5 خطوات عشان تقضي على الاكتئاب وتعيشي حياتك بالألوان!</p>
           </div>
         </article>
         <article className="course">
           <p className="c-num">02</p>
           <div>
-            <h3>The Panic Attacker</h3>
-            <p className="c-tag">Let go your fears and start breathing!</p>
-            <p className="c-note">الكورس ده للناس اللي حضرت Back To Life لأنه مبني عليه.</p>
+            <h3 className="lat">The Panic Attacker</h3>
+            <p className="c-tag lat">Let go your fears and start breathing!</p>
+            <p className="c-note">الكورس ده للناس اللي حضرت <span className="lat-in">Back To Life</span> لأنه مبني عليه.</p>
           </div>
         </article>
       </section>
@@ -146,7 +146,7 @@ export function App() {
             <p className="h-l">الاتصال والواتساب</p>
             <p className="h-v">من الأحد – الخميس: 9ص – 5 م</p>
             <p className="h-l">الحجز باسم</p>
-            <p className="h-v">Sahar Elkhouly</p>
+            <p className="h-v lat">Sahar Elkhouly</p>
           </div>
         </div>
       </section>

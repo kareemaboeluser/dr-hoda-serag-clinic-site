@@ -59,6 +59,8 @@ ul,ol{list-style:none}
 .course h3{font-weight:600;font-size:clamp(19px,2.3vw,24px);line-height:1.4;letter-spacing:0}
 .c-tag{font-size:16px;line-height:1.9;color:var(--ink);margin-top:6px;max-width:46ch}
 .c-note{font-size:13.5px;color:var(--muted);margin-top:8px}
+.lat{direction:ltr;unicode-bidi:isolate;text-align:right}
+.lat-in{direction:ltr;unicode-bidi:isolate}
 
 .record{padding-top:clamp(40px,6vw,78px)}
 .rec{font-size:clamp(16px,1.9vw,18px);line-height:2.1;margin-top:clamp(16px,2.2vw,24px);max-width:62ch}
