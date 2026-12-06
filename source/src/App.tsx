@@ -90,13 +90,13 @@ const HERO = [
 ];
 
 function Plate() {
-  const nodes = [70, 285, 500, 715, 940];
+  const nodes = [120, 320, 500, 680, 880];
   const ys = [300, 270, 302, 266, 290];
   return (
     <svg className="p-plate" viewBox="0 0 1000 400" preserveAspectRatio="xMidYMid meet"
       role="img" aria-label="رسم تخطيطي لخطوات برنامج Back To Life الخمس على مسار واحد">
       <g fill="none" strokeLinecap="round" strokeLinejoin="round">
-        <path className="p-curve" d="M70,300 Q177,262 285,270 Q392,278 500,302 Q607,326 715,266 Q827,206 940,290" />
+        <path className="p-curve" d="M120,300 Q220,262 320,270 Q410,278 500,302 Q590,326 680,266 Q790,206 880,290" />
         <g className="p-lead">
           {nodes.map((x, i) => (
             <line key={x} x1={x} y1={176} x2={x} y2={ys[i] - 12} />
@@ -117,12 +117,14 @@ function Plate() {
           <g key={s.n}>
             <text className="p-num" x={nodes[i]} y="44" textAnchor="middle">{s.n}</text>
             {s.en.map((line, j) => (
-              <text key={line} className="p-en" x={nodes[i]} y={76 + j * 17} textAnchor="middle" direction="ltr">{line}</text>
+              <text key={line} className="p-en" x={nodes[i]} y={76 + j * 17}
+                textAnchor={i === 0 ? 'start' : i === STEPS.length - 1 ? 'end' : 'middle'}
+                direction="ltr" textRendering="geometricPrecision">{line}</text>
             ))}
           </g>
         ))}
       </g>
-      <text className="p-cap" x="0" y="384" textAnchor="start">Back To Life · خمس خطوات</text>
+      <text className="p-cap" x="0" y="384" textAnchor="start" direction="ltr">Back To Life · خمس خطوات</text>
       <text className="p-cap" x="1000" y="384" textAnchor="end" direction="ltr">5 STEPS</text>
     </svg>
   );

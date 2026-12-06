@@ -74,7 +74,7 @@
 .p-node circle{fill:var(--paper);stroke:var(--accent);stroke-width:1.4}
 .p-node .p-dot{fill:var(--accent);stroke:none}
 .p-num{font-family:var(--f-d);font-size:20px;font-weight:700;fill:var(--accent)}
-.p-en{font-family:var(--f-t);font-size:12.5px;font-weight:600;fill:var(--ink);letter-spacing:.01em}
+.p-en{font-family:var(--f-t);font-size:11.5px;font-weight:600;fill:var(--ink);letter-spacing:.01em}
 .p-cap{font-family:var(--f-t);font-size:9.5px;letter-spacing:.24em;fill:var(--ink-3)}
 .ready .p-curve{stroke-dasharray:1600;stroke-dashoffset:1600}
 .ready .p-plate-wrap.in .p-curve{stroke-dashoffset:0;transition:stroke-dashoffset 1.7s cubic-bezier(.19,1,.22,1)}
@@ -91,7 +91,7 @@
 
 /* ---------- material band ---------- */
 .h-band{margin:0;position:relative}
-.h-band img{display:block;width:100%;height:clamp(210px,34vw,420px);object-fit:cover;object-position:center 45%}
+.h-band img{display:block;width:100%;height:clamp(220px,36vw,440px);object-fit:cover;object-position:34% 46%}
 .h-band figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:16px;
   padding:12px clamp(18px,5vw,56px);border-bottom:1px solid var(--rule);font-size:11px;color:var(--ink-3)}
 .h-band-t{font-family:var(--f-d);font-size:14px;color:var(--accent);letter-spacing:0}
