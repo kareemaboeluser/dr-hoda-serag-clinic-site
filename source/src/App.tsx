@@ -153,7 +153,7 @@ export function App() {
   }, []);
 
   return (
-    <div className="h">
+    <div className="h" dir="rtl">
       <a className="h-skip" href="#program">تخطَّ إلى البرنامج</a>
 
       <header className="h-mast">
