@@ -75,9 +75,9 @@ export function App() {
                 onClick={() => toggle(i)}
                 className="row"
               >
+                <span className="tick" aria-hidden="true" />
                 <span className="num">{AR(i + 1)}</span>
                 <span className="txt">{s}</span>
-                <span className="tick" aria-hidden="true" />
               </button>
             </li>
           ))}
