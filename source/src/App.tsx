@@ -145,7 +145,6 @@ export function App() {
           <div className="hours">
             <p className="h-l">الاتصال والواتساب</p>
             <p className="h-v">من الأحد – الخميس: 9ص – 5 م</p>
-            <p className="h-l">الحجز باسم</p>
             <p className="h-v lat">Sahar Elkhouly</p>
           </div>
         </div>
