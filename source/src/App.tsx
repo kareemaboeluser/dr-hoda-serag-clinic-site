@@ -60,7 +60,7 @@ export function App() {
       <section className="inv wrap">
         <div className="inv-head">
           <h2>عشرين علامة للقلق</h2>
-          <p className="inv-note">بكلامها هي، من صفحة The Panic Attacker</p>
+          <p className="inv-note">بكلامها هي، من موقعها</p>
         </div>
         <p className="inv-how">
           علّمي على اللي بتنطبق عليكي. العدّاد تحت بيمشي لوحده، ومفيش حاجة بتتبعت في أي مكان.
