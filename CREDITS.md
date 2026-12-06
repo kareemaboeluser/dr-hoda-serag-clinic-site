@@ -1,4 +1,4 @@
-# CREDITS — demo build 27
+# CREDITS — demo build 26
 
 Site 27 of the 30-clinic demo set.
 Subject: هدى سراج الدين — طب نفسي / العلاج المعرفي السلوكي.
