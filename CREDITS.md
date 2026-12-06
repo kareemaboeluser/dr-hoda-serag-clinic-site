@@ -1,6 +1,6 @@
 # CREDITS — demo build 26
 
-Site 27 of the 30-clinic demo set.
+Site 26 of the 30-clinic demo set.
 Subject: هدى سراج الدين — طب نفسي / العلاج المعرفي السلوكي.
 Facts and wording taken from her own site: https://drhodaserag.wixsite.com/hodaserag
 
