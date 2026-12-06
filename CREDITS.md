@@ -1,23 +1,20 @@
-# Credits — Dr. Hoda Serag El-Din demo site
+# CREDITS — demo build 27
 
-## Photography
-`assets/leaves-*.jpg` — "Minimal dark green leaves" (Unsplash), released **CC0** on Wikimedia Commons.
-Source: https://commons.wikimedia.org/wiki/File:Minimal_dark_green_leaves_(Unsplash).jpg
+Site 27 of the 30-clinic demo set.
+Subject: هدى سراج الدين — طب نفسي / العلاج المعرفي السلوكي.
+Facts and wording taken from her own site: https://drhodaserag.wixsite.com/hodaserag
 
-## Typefaces
-- **Amiri** (700) — SIL Open Font License 1.1.
-- **IBM Plex Sans Arabic** (400, 600) — SIL Open Font License 1.1.
-Both self-hosted in `assets/` as woff2. No CDN.
+## Images
+- `assets/horizon-*.jpg` — sunset sky over water, Wikimedia Commons, "Sunset sky water.jpg",
+  licence CC0. Cropped to a 1500x638 band. Not a photograph of the clinic or of her.
+  Source: https://commons.wikimedia.org/wiki/File:Sunset_sky_water.jpg
 
-## Content
-All Arabic copy is taken from the clinic's own published site
-(https://drhodaserag.wixsite.com/hodaserag): the "عني" paragraph, the
-Back To Life five steps, the 20 markers on The Panic Attacker page, the
-published phone numbers and hours, and the blog post titles.
-Nothing is invented. No stock portrait is used.
+## Fonts (self-hosted, OFL)
+- IBM Plex Sans Arabic 400 / 600.
 
-## Photographs of the doctor
-`assets/hoda-*.jpg` and `assets/clinic-front-*.jpg` — photographs of Dr. Hoda Serag El-Din
-taken by **Basma Fathy**, published on the clinic's own pages and social accounts
-(instagram.com/hoda_serag). Reproduced unedited for this demo layout, with the
-photographer's credit printed on the page.
+## Notes
+- The twenty signs are her own sentences from the "The Panic Attacker" page, edited only for
+  punctuation. The English phrase for panic attacks was written out in Arabic so the page
+  carries no English in a list row.
+- The tick counter runs in the browser only. Nothing is sent anywhere, and the page says so.
+- No prices, addresses, qualifications beyond her own CV paragraph, or statistics appear.
