@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import leaves from './assets/leaves.jpg';
 
 const FACTS = [
@@ -128,6 +129,25 @@ function Plate() {
 }
 
 export function App() {
+  useEffect(() => {
+    const targets = Array.from(document.querySelectorAll('.h-lede .ln, .p-plate-wrap, .h-band'));
+    document.body.classList.add('ready');
+    if (!('IntersectionObserver' in window)) {
+      targets.forEach((t) => t.classList.add('in'));
+      return;
+    }
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) {
+          e.target.classList.add('in');
+          io.unobserve(e.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -6% 0px', threshold: 0.05 });
+    targets.forEach((t) => io.observe(t));
+    return () => io.disconnect();
+  }, []);
+
   return (
     <div className="h">
       <a className="h-skip" href="#program">تخطَّ إلى البرنامج</a>
