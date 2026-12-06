@@ -1,5 +1,7 @@
 import { useEffect } from 'react';
 import leaves from './assets/leaves.jpg';
+import portrait from './assets/hoda.jpg';
+import clinicPhoto from './assets/clinic-front.jpg';
 
 const FACTS = [
   { k: 'الميلاد', v: '١٩٨٦' },
@@ -178,6 +180,10 @@ export function App() {
               </span>
             ))}
           </p>
+          <figure className="h-portrait">
+            <img src={portrait} alt="د. هدى سراج الدين" />
+            <figcaption>تصوير: باسمة فتحي</figcaption>
+          </figure>
         </div>
       </section>
 
@@ -308,6 +314,10 @@ export function App() {
               <dd>الموقع القديم كان بيستقبل الرسايل من خلال نموذج على صفحة «اتصل بنا»، ومفيش بريد منشور.</dd>
             </div>
           </dl>
+          <figure className="h-clinic">
+            <img src={clinicPhoto} alt="د. هدى سراج الدين في العيادة" loading="lazy" />
+            <figcaption>تصوير: باسمة فتحي</figcaption>
+          </figure>
         </div>
       </section>
 
