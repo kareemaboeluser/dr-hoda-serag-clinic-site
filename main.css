@@ -3,3 +3,6 @@
 /* qa-typo */
 .bar-spec{letter-spacing:normal!important}
 .h-l{letter-spacing:normal!important}
+
+/* arabic tracking: elements measured live with non-zero tracking */
+.bar-name{letter-spacing:normal!important}
